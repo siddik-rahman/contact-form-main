@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  
+  <title>Frontend Mentor | Contact form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <form>
+      <h1>Contact Us</h1>
+      <!-- First & Last Name -->
+      <label for="fname">First Name *</label>
+      <input type="text" id="fname" name="fname">
+      <span class="error" id="fnameError">This field is required</span>
+
+      <label for="lname">Last Name *</label>
+      <input type="text" id="lname" name="lname">
+      <span class="error" id="lnameError">This field is required</span>
+      <!-- Email -->
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" name="email">
+      <span class="error" id="emailError">Enter a valid email</span>
+      <!-- Query option -->
+      <label for="query">Query Type *</label>
+      <div class="radio-group">
+        <label class="radio-card">
+          <input type="radio" name="query">
+          General Enquiry
+        </label>
+
+  
+        <label class="radio-card">
+          <input type="radio" name="query">
+          Support Request
+        </label>
+      </div>
+      <span class="error" id="queryError">Please select an option</span>
+      <!-- Message & consent -->
+      <label for="message">Message *</label>
+      <textarea name="message" id="message" cols="30" rows="10"></textarea>
+      <span class="error" id="messageError">This field is required</span></span>
+      <label class="checkbox-card">
+        <input type="checkbox" name="consent">
+        I consent to being contacted by the team *
+      </label>
+      <span class="error" id="consentError">This field is required</span></span>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+
+ 
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
